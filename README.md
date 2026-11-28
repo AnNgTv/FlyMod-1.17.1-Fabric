@@ -23,3 +23,7 @@ A lightweight and efficient flight mod for Minecraft 1.17.1, built using the Fab
 
 ## 📜 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
